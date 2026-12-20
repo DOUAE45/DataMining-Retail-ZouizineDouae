@@ -1,0 +1,51 @@
+{
+  "raw": 541909,
+  "clean": 522504,
+  "missing_customer": 135080,
+  "clients": 4334,
+  "factures": 19773,
+  "sales": 10246820.870000001,
+  "basket": 518.2228731097962,
+  "train": 2319,
+  "test": 995,
+  "cohort": 3314,
+  "return_rate": 0.5875075437537719,
+  "k": 2,
+  "silhouette": 0.44581307332537945,
+  "rules_fr": 23,
+  "tree_params": {
+    "ccp_alpha": 0.005,
+    "max_depth": 3,
+    "min_samples_leaf": 20
+  },
+  "knn_params": {
+    "kneighborsclassifier__n_neighbors": 31,
+    "kneighborsclassifier__weights": "uniform"
+  },
+  "metrics": [
+    {
+      "Modele": "Majorite",
+      "Accuracy": 0.5879396984924623,
+      "Precision0": 0.0,
+      "Rappel0": 0.0,
+      "F1_0": 0.0,
+      "AUC": 0.5
+    },
+    {
+      "Modele": "Arbre",
+      "Accuracy": 0.6311557788944724,
+      "Precision0": 0.5328244274809161,
+      "Rappel0": 0.8512195121951219,
+      "F1_0": 0.6553990610328638,
+      "AUC": 0.7202981029810298
+    },
+    {
+      "Modele": "KNN",
+      "Accuracy": 0.678391959798995,
+      "Precision0": 0.6004464285714286,
+      "Rappel0": 0.6560975609756098,
+      "F1_0": 0.627039627039627,
+      "AUC": 0.7331269543464666
+    }
+  ]
+}
